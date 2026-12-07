@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SMS Opt-In | ColdFront Studio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;800;900&display=swap');
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Inter Tight','Helvetica Neue',Arial,sans-serif;background:#0A0A0F;color:#F2F2F5;line-height:1.65;-webkit-font-smoothing:antialiased}
+.wrap{max-width:760px;margin:0 auto;padding:72px 24px 100px}
+a{color:#4B6EFF}
+h1{font-size:clamp(1.8rem,4vw,2.6rem);font-weight:800;letter-spacing:-.03em;margin-bottom:8px}
+.updated{color:#8b8b99;font-size:.85rem;margin-bottom:40px}
+h2{font-size:1.2rem;font-weight:700;margin:36px 0 12px;letter-spacing:-.01em}
+p{margin-bottom:14px;color:#cfcfd6}
+ul,ol{margin:0 0 14px 20px;color:#cfcfd6}
+li{margin-bottom:6px}
+.back{display:inline-block;margin-bottom:32px;color:#8b8b99;font-size:.85rem;text-decoration:none}
+.callout{background:#111118;border:1px solid #23232d;border-radius:8px;padding:18px 20px;margin:20px 0;font-size:.95rem}
+.label{display:block;color:#8b8b99;font-size:.8rem;text-transform:uppercase;letter-spacing:.06em;margin-bottom:6px}
+.script{color:#F2F2F5;font-size:1rem}
+.bubble{background:#1b2a6b;color:#fff;border-radius:14px 14px 14px 4px;padding:12px 16px;max-width:520px;margin:10px 0}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="back" href="/">&larr; ColdFront Studio</a>
+  <h1>How callers opt in to text messages</h1>
+  <div class="updated">Last updated: December 2026</div>
+
+  <p>ColdFront Studio (operated by Krish Mohan Nayak, DBA ColdFront Studio) runs missed-call text-back for local home-service businesses. This page shows exactly how a caller opts in before any text is sent. Nobody is texted unless they press 1 on the call.</p>
+
+  <h2>1. The voice prompt (call to action)</h2>
+  <p>When someone calls a business that uses our service, an automated voice plays this prompt before the call rings through. The business's own name is spoken in place of {Business Name}.</p>
+  <div class="callout">
+    <span class="label">Voice prompt, played on the call</span>
+    <p class="script">"Thanks for calling {Business Name}. Press 1 to opt in to receive a follow-up text message if we're unable to answer your call right now. Message and data rates may apply."</p>
+  </div>
+  <p>Some businesses forward only the calls they can't answer. On those lines the prompt is:</p>
+  <div class="callout">
+    <span class="label">Voice prompt, forwarded-call lines</span>
+    <p class="script">"Thanks for calling {Business Name}. Sorry we couldn't get to the phone. Press 1 and we'll text you right now so we can help. Message and data rates may apply."</p>
+  </div>
+  <p>For example, for a business named Smith Heating and Air, the caller hears: "Thanks for calling Smith Heating and Air. Press 1 to opt in to receive a follow-up text message if we're unable to answer your call right now. Message and data rates may apply."</p>
+
+  <h2>2. What happens next</h2>
+  <ul>
+    <li><strong>Caller presses 1:</strong> they are opted in. If the call is not answered, they get one follow-up text from the business's number.</li>
+    <li><strong>Caller does not press 1:</strong> they are not opted in and receive no text.</li>
+    <li>The text goes only to the number the caller called from. We never buy, rent, or import phone lists.</li>
+  </ul>
+
+  <h2>3. The first text</h2>
+  <div class="bubble">Hey! Sorry we missed your call at {Business Name}. What can we help with? (Reply here and we'll get right back to you. Reply STOP to opt out.)</div>
+  <p>If the caller replies, an assistant for that business asks what they need, their name, and a good time, then passes the details to the business owner.</p>
+
+  <h2>4. Customers of our client businesses</h2>
+  <p>A business using our service may also text its own customers who agreed to receive texts when booking or requesting a quote: appointment reminders, quote follow-ups, "on our way" notices, and one review request after a completed job. Our <a href="/terms.html">Terms</a> require businesses to text only people who agreed to it.</p>
+
+  <h2>5. Opting out and getting help</h2>
+  <ul>
+    <li>Reply <strong>STOP</strong> (or STOPALL, UNSUBSCRIBE, CANCEL, END, QUIT) at any time to stop all texts from that number. The opt-out takes effect immediately.</li>
+    <li>Reply <strong>HELP</strong> for help. The reply names the business, gives its number, and repeats the STOP instructions.</li>
+    <li>Reply <strong>START</strong> to opt back in.</li>
+    <li>Message frequency varies based on the conversation. Message and data rates may apply.</li>
+  </ul>
+  <p>Mobile numbers and opt-in data are never shared with third parties or affiliates for marketing. See our <a href="/privacy.html">Privacy Policy</a> and <a href="/terms.html">Terms</a>.</p>
+
+  <h2>Contact</h2>
+  <p>Questions: <a href="mailto:hello.coldfrontstudio@gmail.com">hello.coldfrontstudio@gmail.com</a></p>
+</div>
+</body>
+</html>
