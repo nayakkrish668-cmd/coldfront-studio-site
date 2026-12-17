@@ -20,6 +20,12 @@
 <meta property="og:description" content="Call the demo line from your cell, say your shop name and press 1. Founding Shop program: 5 HVAC shops get 60 days free from go-live.">
 <meta property="og:url" content="https://coldfront.studio/">
 <meta property="og:type" content="website">
+<meta property="og:image" content="https://coldfront.studio/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="ColdFront Studio: missed HVAC calls, texted back in seconds. Call the demo at (706) 808-2127.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://coldfront.studio/og.png">
 <meta name="theme-color" content="#0A0A0F">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -467,6 +473,9 @@ body.menu-open .nav{background:var(--bg);color:#fff}
 .offer__terms{display:grid;gap:12px;border-top:1px solid var(--line);padding-top:22px}
 .offer__terms p{font-size:15.5px;line-height:1.5;color:#333}
 .offer__terms b{color:#000;font-weight:600}
+.spots{display:inline-flex;align-items:center;gap:8px;margin:14px 0 0;font-size:14px;color:#333;background:#f1f3ff;border-radius:999px;padding:6px 12px}
+.spots i{width:8px;height:8px;border-radius:50%;background:#1fa463;box-shadow:0 0 0 3px rgba(31,164,99,.18)}
+.spots b{color:#000;font-weight:600}
 .offer__card{background:#f1f3ff;border-radius:6px;padding:12px 14px}
 .offer__cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px}
 .offer__cta .btn{flex:1 1 180px}
@@ -645,6 +654,8 @@ body.menu-open .nav{background:var(--bg);color:#fff}
   <div class="offer rv">
     <div class="offer__main">
       <span class="plan__tag">Founding Shop</span>
+      <!-- FOUNDING SPOTS: update by hand when a shop signs (change both numbers in data-left and the text) -->
+      <p class="spots" data-left="5"><i></i><b>5 of 5</b> founding spots open</p>
       <div class="price">$0<small> today</small></div>
       <div class="offer__terms">
         <p><b>60 days free from go-live.</b> Go-live is the day your ColdFront number is set up, not the day you sign up.</p>
@@ -866,7 +877,7 @@ body.menu-open .nav{background:var(--bg);color:#fff}
     }
     fetch(FORM_ENDPOINT,{method:'POST',headers:{'Accept':'application/json'},body:fd})
       .then(function(r){return r.json().catch(function(){return {}}).then(function(j){if(!r.ok||j.success===false||j.ok===false)throw new Error('send failed')})})
-      .then(function(){msg.textContent='Thanks. We got your request and will be in touch soon.';$('#requestFallback').hidden=true;f.reset();$('#styleChoice').textContent=''})
+      .then(function(){track('claim-sent');msg.textContent='Thanks. We got your request and will be in touch soon.';$('#requestFallback').hidden=true;f.reset();$('#styleChoice').textContent=''})
       .catch(function(){msg.textContent='That did not send, so we are opening your email app instead. Send the email there to finish.';viaEmailApp()})
       .then(function(){btn.disabled=false;btn.textContent=label});
   });
@@ -890,6 +901,24 @@ body.menu-open .nav{background:var(--bg);color:#fff}
   }
   addEventListener('scroll',function(){if(!tick){tick=true;requestAnimationFrame(onScroll)}},{passive:true});
   addEventListener('resize',onScroll);
+
+  /* ===== analytics (GoatCounter: free, no cookies, no consent banner). Same site code as the outreach page. ===== */
+  var GC_CODE='coldfrontstudios';
+  function track(name){try{if(window.goatcounter&&window.goatcounter.count)window.goatcounter.count({path:'home-'+name,title:'Homepage: '+name,event:true})}catch(e){}}
+  if(GC_CODE){
+    window.goatcounter={no_onload:true,allow_local:false};
+    var gs=document.createElement('script');gs.async=true;gs.src='https://gc.zgo.at/count.js';
+    gs.setAttribute('data-goatcounter','https://'+GC_CODE+'.goatcounter.com/count');
+    gs.onload=function(){try{window.goatcounter.count({path:'/',title:'Homepage'})}catch(e){}};
+    document.head.appendChild(gs);
+  }
+  document.addEventListener('click',function(e){
+    var a=e.target.closest&&e.target.closest('a');if(!a)return;
+    var h=a.getAttribute('href')||'';
+    if(h.indexOf('tel:')===0)track('click-call');
+    else if(h==='#claim')track('click-claim-spot');
+    else if(h.indexOf('/demos/')===0)track('click-sample-site');
+  },true);
 
   onScroll();
 })();

@@ -17,10 +17,16 @@
 </script>
 <meta name="robots" content="noindex, nofollow">
 <link rel="canonical" href="https://coldfront.studio/outreach/">
-<meta property="og:title" content="Stop losing jobs to missed calls">
-<meta property="og:description" content="An AI texts your missed callers back in seconds, so the job doesn't go to the next company. See it in action, plus the free website we built for you.">
+<meta property="og:title" content="Missed calls, texted back in seconds">
+<meta property="og:description" content="Missed callers press 1 and get a text from your shop, and you get their name, address and problem. Founding Shop program: 60 days free from go-live.">
 <meta property="og:url" content="https://coldfront.studio/outreach/">
 <meta property="og:type" content="website">
+<meta property="og:image" content="https://coldfront.studio/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="ColdFront Studio: missed HVAC calls, texted back in seconds. Call the demo at (706) 808-2127.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://coldfront.studio/og.png">
 <meta name="theme-color" content="#0A0A0F">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -452,6 +458,7 @@ body.menu-open .nav{background:var(--bg);color:#fff}
 .bf__view iframe{position:absolute;left:0;top:0;width:1280px;height:1000px;border:0;transform-origin:0 0;pointer-events:none;background:#fff}
 .bf__view a{position:absolute;inset:0;z-index:2;font-size:0}
 .bf__poster{position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:24px;background:linear-gradient(160deg,#17171f,#0f0f14);color:#8b8b99;font-size:13px}
+.yd__card.lite .bf__msg{display:inline-block;margin-top:6px;padding:8px 14px;border-radius:999px;background:#4B6EFF;color:#fff;font-weight:500}
 .bf__poster b{display:block;font-size:clamp(20px,2.4vw,30px);font-weight:300;letter-spacing:-.05em;color:#fff;margin-bottom:8px}
 .hero__tag{margin:16px auto 0;max-width:440px;font-size:14.5px;line-height:1.45;color:#c9c9d6}
 .hero__tag b{color:#fff;font-weight:500}
@@ -563,6 +570,45 @@ html.intro-on .badge,html.intro-on .hero h1 em,html.intro-on .hero__sub,html.int
 .mathcard .fine{margin-top:16px;font-size:12px;color:#8b8fa8;line-height:1.5}
 @media (max-width:768px){.math__inner{grid-template-columns:1fr}.math{padding:90px var(--gutter)}}
 @media (max-height:520px) and (orientation:landscape){:root{--bar-h:0px;--nav-h:56px}.announce{display:none}}
+/* Founding Shop page additions */
+.steps{list-style:none;counter-reset:s;display:grid;gap:14px;margin:22px 0 4px;max-width:440px}
+.steps li{counter-increment:s;position:relative;padding-left:44px;color:#c4c8dc;line-height:1.5;font-size:15.5px}
+.steps li::before{content:counter(s);position:absolute;left:0;top:-2px;width:30px;height:30px;border-radius:50%;background:#fff;color:#000;display:grid;place-items:center;font-size:13px;font-weight:600}
+.steps li b{color:#fff;font-weight:600}
+.steps__note{margin-top:14px;font-size:13px;color:#8b8fa8!important}
+.offer{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:1.05fr 1fr;border-radius:8px;overflow:hidden;border:1px solid #fff}
+.offer__main{background:#fff;color:#000;padding:clamp(26px,4vw,44px)}
+.offer__main .plan__tag{color:var(--accent-dim)}
+.offer__main .price{font-size:clamp(48px,5.4vw,72px);font-weight:300;letter-spacing:-.06em;line-height:1;margin:18px 0 22px}
+.offer__main .price small{font-size:16px;letter-spacing:0;color:#666;font-weight:400}
+.offer__terms{display:grid;gap:12px;border-top:1px solid var(--line);padding-top:22px}
+.offer__terms p{font-size:15.5px;line-height:1.5;color:#333}
+.offer__terms b{color:#000;font-weight:600}
+.spots{display:inline-flex;align-items:center;gap:8px;margin:14px 0 0;font-size:14px;color:#333;background:#f1f3ff;border-radius:999px;padding:6px 12px}
+.spots i{width:8px;height:8px;border-radius:50%;background:#1fa463;box-shadow:0 0 0 3px rgba(31,164,99,.18)}
+.spots b{color:#000;font-weight:600}
+.offer__card{background:#f1f3ff;border-radius:6px;padding:12px 14px}
+.offer__cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px}
+.offer__cta .btn{flex:1 1 180px}
+.btn--line{border:1px solid #000;color:#000;background:transparent}
+.offer__side{background:var(--surface);padding:clamp(26px,4vw,44px)}
+.offer__side h3{font-size:12px;letter-spacing:.1em;text-transform:uppercase;font-weight:500;color:#8f9bff;margin-bottom:16px}
+.offer__side ul{display:grid;gap:12px;margin-bottom:30px}
+.offer__side li{display:flex;gap:10px;font-size:14.5px;line-height:1.45;color:#ddd}
+.offer__side li svg{flex:none;width:16px;margin-top:2px;stroke:var(--accent)}
+.offer__fine{font-size:13px;color:var(--muted)}
+.offer__fine a{text-decoration:underline;text-underline-offset:3px}
+.regular{max-width:1180px;margin:40px auto 0}
+.regular h3{font-size:12px;letter-spacing:.08em;text-transform:uppercase;font-weight:500;color:var(--muted);margin-bottom:16px}
+.regular__grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.regular__grid>div{border:1px solid var(--border);border-radius:8px;padding:20px;background:var(--surface)}
+.regular__grid b{display:block;font-weight:500;font-size:16px;margin-bottom:4px}
+.regular__grid span{display:block;font-size:13.5px;color:#cfd3e6;margin-bottom:8px}
+.regular__grid p{font-size:13px;color:var(--muted);line-height:1.5}
+.regular__grid a{text-decoration:underline}
+@media (max-width:860px){.offer{grid-template-columns:1fr}.regular__grid{grid-template-columns:1fr}}
+.phone__body .sys--ok{background:#e3f6ea;color:#17663a}
+@media (max-width:768px){.hero__cta .btn--white{width:100%}.steps li{font-size:15px}.numbox{display:block}.demo .demo__copy{background:rgba(10,10,20,.78);border-radius:10px;padding:24px 20px}.final .call{font-size:22px}}
 </style>
 <noscript><style>.rv{opacity:1!important;transform:none!important}</style></noscript>
 </head>
@@ -577,7 +623,7 @@ html.intro-on .badge,html.intro-on .hero h1 em,html.intro-on .hero__sub,html.int
 <a class="skip-link" href="#top">Skip to content</a>
 
 <div class="announce" id="announce" role="region" aria-label="Offer">
-  <span id="annText"><b>AI answers every missed call.</b> A free website is included too.</span>
+  <span id="annText"><b>Founding Shop program:</b> 5 shops get 60 days free from go-live. $0 today, then $397/mo.</span>
   <button class="announce__x" id="announceX" aria-label="Dismiss"><svg width="12" height="12" viewBox="0 0 12 12" stroke="currentColor" stroke-width="1.4"><path d="M1 1l10 10M11 1L1 11"/></svg></button>
 </div>
 
@@ -587,11 +633,11 @@ html.intro-on .badge,html.intro-on .hero h1 em,html.intro-on .hero__sub,html.int
     ColdFront Studio
   </a>
   <nav class="nav__links" aria-label="Primary">
-    <a href="#top">Home</a><a href="#vid">Watch it</a><a href="#demo">How it texts back</a><a href="#math">The math</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a>
+    <a href="#top">Home</a><a href="#vid">Watch it</a><a href="#demo">How it texts back</a><a href="#math">The math</a><a href="#pricing">Founding offer</a><a href="#faq">FAQ</a>
   </nav>
   <div class="nav__right">
-    <a href="tel:+17068082127" class="phone-link">(706) 808-2127</a>
-    <a href="#demo" class="btn btn--white btn--sm" id="navCta">See how it works</a>
+    <a href="tel:+17068082127" class="phone-link">Demo: (706) 808-2127</a>
+    <a href="#claim" class="btn btn--white btn--sm" id="navCta">Claim a spot</a>
     <a href="tel:+17068082127" class="callbtn" aria-label="Call (706) 808-2127"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg></a>
     <button class="burger" id="burger" aria-expanded="false" aria-controls="menu" aria-label="Menu"><i></i><i></i></button>
   </div>
@@ -603,10 +649,10 @@ html.intro-on .badge,html.intro-on .hero h1 em,html.intro-on .hero__sub,html.int
     <li><a href="#vid">Watch it</a></li>
     <li><a href="#demo">How it texts back</a></li>
     <li><a href="#math">The math</a></li>
-    <li><a href="#pricing">Pricing</a></li>
+    <li><a href="#pricing">Founding offer</a></li>
     <li><a href="#faq">FAQ</a></li>
   </ul>
-  <div class="menu__foot"><a class="btn btn--white" href="#demo">See how it works</a><a class="btn btn--ghost" href="tel:+17068082127">Call now</a></div>
+  <div class="menu__foot"><a class="btn btn--white" href="tel:+17068082127">Call the demo</a><a class="btn btn--ghost" href="#claim">Claim a spot</a></div>
 </div>
 
 <main id="top" tabindex="-1">
@@ -617,17 +663,17 @@ html.intro-on .badge,html.intro-on .hero h1 em,html.intro-on .hero__sub,html.int
   <div class="hero__copy">
     <div class="badge"><i></i><span id="heroBadge">AI picks up when you can't</span></div>
     <h1 class="h-xl" id="heroH1"><span><em id="heroL1">Stop losing jobs</em></span><span class="name"><em id="heroName">to missed calls</em></span></h1>
-    <p class="hero__sub" id="heroSub">When you can't pick up, the caller gets a text back in seconds, so the job doesn't go to the next company. We'll also build you a free website like the ones below.</p>
-    <p class="hero__tag"><b>The website is the free sample.</b> The text-back is what pays for itself.</p>
+    <p class="hero__sub" id="heroSub">When you can't pick up, the caller presses 1 and gets a text from your shop. It asks what's wrong, their name and their address, then sends you the lead so you call back ready.</p>
+    <p class="hero__tag"><b>Founding Shop program:</b> 60 days free from go-live, $0 today, then $397/mo. Cancel before day 60 and pay nothing.</p>
     <div class="hero__cta">
-      <a class="btn btn--white" id="demoBtn" href="#mockup">Get free mockup</a>
-      <a class="btn btn--ghost" href="#pricing" id="heroSecond">See pricing</a>
+      <a class="btn btn--white" id="demoBtn" href="tel:+17068082127">Call the demo: (706) 808-2127</a>
+      <a class="btn btn--ghost" href="#pricing" id="heroSecond">See the Founding offer</a>
     </div>
-    <p class="hero__note" id="heroNote">Free sample. No credit card, no sign-up.</p>
+    <p class="hero__note" id="heroNote">From your cell: say your shop name, press 1, watch for the text. <a href="#demo">How the demo works</a></p>
   </div>
   <div class="showcase showcase--vid">
     <div class="vid rv" id="vid">
-      <video id="walk" src="/outreach/how-it-works.mp4#t=0.1" preload="metadata" playsinline aria-label="Walkthrough video: a missed call becomes a booked job"></video>
+      <video id="walk" src="/outreach/how-it-works.mp4" poster="/outreach/how-it-works.jpg" preload="none" playsinline aria-label="Walkthrough video: how a missed call becomes a text and a lead"></video>
       <button class="vid__play" id="vidPlay" type="button" aria-label="Play the walkthrough video"><span><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 4l14 8-14 8z"/></svg></span></button>
     </div>
     <p class="vid__cap">A walkthrough using an HVAC business as the example. It works the same way for every trade. About 2 minutes, tap play.</p>
@@ -641,9 +687,15 @@ html.intro-on .badge,html.intro-on .hero h1 em,html.intro-on .hero__sub,html.int
   </div>
   <div class="demo__inner">
     <div class="demo__copy rv">
-      <h3>A missed call becomes a booked job</h3>
-      <p>The caller gets a text back within seconds. The assistant asks what they need, collects the details and offers a time. You get the summary. The conversation on the right is a sample written for your trade.</p>
-      <div class="numbox"><small>Try it yourself</small><a href="tel:+17068082127">(706) 808-2127</a><span>Call and let it ring. It texts you back. Standard message rates may apply.</span></div>
+      <h3>Try it yourself. It takes about a minute.</h3>
+      <ol class="steps">
+        <li><b>Call from your cell.</b> Texts can't reach a landline, so don't use the shop line.</li>
+        <li><b>Say your shop name</b> if it asks. The demo answers as your shop.</li>
+        <li><b>Press 1</b> when it asks. That's the opt-in that sends the text.</li>
+        <li><b>Check your texts</b> and reply like a customer would.</li>
+      </ol>
+      <div class="numbox"><small>Demo line</small><a href="tel:+17068082127">(706) 808-2127</a><span>Msg &amp; data rates may apply. Reply STOP to opt out.</span></div>
+      <p class="steps__note">If it can't make out your shop name, it uses a sample name, ABC Home Services.</p>
     </div>
     <div class="rv d1">
       <div class="phone">
@@ -662,13 +714,13 @@ html.intro-on .badge,html.intro-on .hero h1 em,html.intro-on .hero__sub,html.int
 <section class="yd" id="yourdemo" data-nav="light" hidden>
   <div class="yd__head">
     <div>
-      <h2 class="h-lg rv" id="ydH">And the free website we built for you.</h2>
+      <h2 class="h-lg rv" id="ydH">Bonus: a sample website we built for you.</h2>
       <p class="yd__sub rv d1">Three designs, each with your name on it. They drift past on their own. Click any one to open it.</p>
     </div>
     <a class="btn btn--black rv d1" id="ydBtn" href="#" target="_blank" rel="noopener">See all 3 designs</a>
   </div>
   <div class="yd__stage" id="ydStage" role="group" aria-label="Three website designs for your business"></div>
-  <p class="yd__note">Live previews. Click any design to open the full site in a new tab.</p>
+  <p class="yd__note" id="ydNote">Live previews. Click any design to open the full site in a new tab.</p>
 </section>
 
 <!-- THE MATH -->
@@ -699,7 +751,7 @@ html.intro-on .badge,html.intro-on .hero h1 em,html.intro-on .hero__sub,html.int
       <div class="per">per month, from calls that go unanswered</div>
       <hr>
       <p class="brk" id="mathBreak"></p>
-      <a class="btn btn--white" href="#pricing">See pricing</a>
+      <a class="btn btn--white" href="#pricing">See the Founding offer</a>
       <p class="fine">An estimate from the numbers you set, not a guarantee of results. Recovered jobs depend on your business and who calls.</p>
     </div>
   </div>
@@ -707,56 +759,48 @@ html.intro-on .badge,html.intro-on .hero h1 em,html.intro-on .hero__sub,html.int
 
 <section class="pricing" id="pricing" data-nav="dark">
   <div class="pricing__head">
-    <h2 class="h-lg rv" style="max-width:520px">Pick how much of your local presence we run for you.</h2>
-    <p class="rv d1">Start with missed-call recovery and a website. Add review management, SMS follow-up and local SEO as you grow.</p>
+    <h2 class="h-lg rv" style="max-width:560px">Founding Shop program: 5 HVAC shops</h2>
+    <p class="rv d1">We're new, and we want real results from real shops. The first 5 HVAC shops get 60 days free in return for honest feedback.</p>
   </div>
-  <div class="guarantee rv">
-    <div class="guarantee__t"><div class="guarantee__ic"><svg viewBox="0 0 20 20" fill="none" stroke-width="2" stroke-linecap="round"><path d="M10 2l6 2.5v5c0 4-2.6 6.8-6 8-3.4-1.2-6-4-6-8v-5z"/><path d="M7 10l2.2 2.2L13 8"/></svg></div>
-      <div><b>7-day subscription trial. No contract. Cancel anytime.</b><span>$399 setup is charged at checkout. Monthly subscription billing begins after the 7-day trial. Texting on your own number goes live once its carrier registration is approved.</span></div></div>
-    <a href="https://buy.stripe.com/bJe6oHdG44iebWP3dw3Je04" class="btn btn--white">View trial &amp; setup</a>
-  </div>
-  <div class="plans">
-    <div class="plan rv">
-      <span class="plan__tag">Starter</span><h3>Missed-Call Recovery</h3>
-      <div class="price">$397<small> /month</small></div><div class="per">+ $399 one-time setup</div>
-      <ul>
-        <li><svg viewBox="0 0 16 16" fill="none" stroke-width="2"><path d="M2 8l4 4 8-9"/></svg>AI missed-call text-back + appointment booking</li>
-        <li><svg viewBox="0 0 16 16" fill="none" stroke-width="2"><path d="M2 8l4 4 8-9"/></svg>Personalized website built with your name, logo and photos</li>
-        <li><svg viewBox="0 0 16 16" fill="none" stroke-width="2"><path d="M2 8l4 4 8-9"/></svg>Monthly Google Business Profile posting (2&ndash;4 posts/mo)</li>
-      </ul>
-      <a href="https://buy.stripe.com/bJe6oHdG44iebWP3dw3Je04" class="btn btn--ghost">Get started</a>
+  <div class="offer rv">
+    <div class="offer__main">
+      <span class="plan__tag">Founding Shop</span>
+      <!-- FOUNDING SPOTS: update by hand when a shop signs (change both numbers in data-left and the text) -->
+      <p class="spots" data-left="5"><i></i><b>5 of 5</b> founding spots open</p>
+      <div class="price">$0<small> today</small></div>
+      <div class="offer__terms">
+        <p><b>60 days free from go-live.</b> Go-live is the day your ColdFront number is set up, not the day you sign up.</p>
+        <p><b>Then $397/month.</b> Cancel before day 60 and you pay nothing.</p>
+        <p><b>No setup fee.</b> No contract.</p>
+        <p class="offer__card"><b>A card is required to hold your spot.</b> Nothing is charged until day 60.</p>
+      </div>
+      <div class="offer__cta">
+        <a class="btn btn--black" href="#claim">Claim a spot</a>
+        <a class="btn btn--line" href="tel:+17068082127">Try the demo first</a>
+      </div>
     </div>
-    <div class="plan plan--hi rv d1">
-      <span class="plan__tag">Most popular</span><h3>Growth</h3>
-      <div class="price">$697<small> /month</small></div><div class="per">+ $399 one-time setup</div>
+    <div class="offer__side">
+      <h3>Included while you're subscribed</h3>
       <ul>
-        <li><svg viewBox="0 0 16 16" fill="none" stroke-width="2"><path d="M2 8l4 4 8-9"/></svg>Everything in Starter</li>
-        <li><svg viewBox="0 0 16 16" fill="none" stroke-width="2"><path d="M2 8l4 4 8-9"/></svg>Automated review requests + review monitoring dashboard</li>
-        <li><svg viewBox="0 0 16 16" fill="none" stroke-width="2"><path d="M2 8l4 4 8-9"/></svg>SMS appointment reminders &amp; "on our way" texts</li>
-        <li><svg viewBox="0 0 16 16" fill="none" stroke-width="2"><path d="M2 8l4 4 8-9"/></svg>Automated quote follow-up + monthly performance report</li>
+        <li><svg viewBox="0 0 16 16" fill="none" stroke-width="2"><path d="M2 8l4 4 8-9"/></svg>Missed-call text-back from your own local ColdFront number</li>
+        <li><svg viewBox="0 0 16 16" fill="none" stroke-width="2"><path d="M2 8l4 4 8-9"/></svg>Text intake: the problem, the caller's name and address, sent to you</li>
+        <li><svg viewBox="0 0 16 16" fill="none" stroke-width="2"><path d="M2 8l4 4 8-9"/></svg>Google review request texts, quote follow-ups and appointment reminders (Growth plan features)</li>
+        <li><svg viewBox="0 0 16 16" fill="none" stroke-width="2"><path d="M2 8l4 4 8-9"/></svg>A monthly report of calls caught</li>
       </ul>
-      <a href="https://buy.stripe.com/00w5kDfOc01Y3qjdSa3Je05" class="btn btn--black">Get started</a>
-    </div>
-    <div class="plan rv d2">
-      <span class="plan__tag">Full-Service</span><h3>Full-Service</h3>
-      <div class="price">$1,200+<small> /month</small></div><div class="per">+ $399 one-time setup</div>
+      <h3>What we ask in return</h3>
       <ul>
-        <li><svg viewBox="0 0 16 16" fill="none" stroke-width="2"><path d="M2 8l4 4 8-9"/></svg>Everything in Growth</li>
-        <li><svg viewBox="0 0 16 16" fill="none" stroke-width="2"><path d="M2 8l4 4 8-9"/></svg>Active local SEO &amp; ongoing GBP optimization</li>
-        <li><svg viewBox="0 0 16 16" fill="none" stroke-width="2"><path d="M2 8l4 4 8-9"/></svg>Full CRM pipeline management, lead to review</li>
-        <li><svg viewBox="0 0 16 16" fill="none" stroke-width="2"><path d="M2 8l4 4 8-9"/></svg>Dedicated monthly check-in call + priority support</li>
+        <li><svg viewBox="0 0 16 16" fill="none" stroke-width="2"><path d="M2 8l4 4 8-9"/></svg>Turn on call forwarding within 48 hours of getting your number. We'll help.</li>
+        <li><svg viewBox="0 0 16 16" fill="none" stroke-width="2"><path d="M2 8l4 4 8-9"/></svg>Honest feedback, and permission to share your results as a case study.</li>
       </ul>
-      <a href="mailto:hello.coldfrontstudio@gmail.com?subject=ColdFront%20Full-Service%20inquiry" class="btn btn--ghost">Talk to us</a>
+      <p class="offer__fine">One spot per business. A Google review is never required. <a href="/terms.html">Full terms</a></p>
     </div>
   </div>
-  <p class="ph-note">Setup fee covers your website build, Google Business Profile cleanup and initial platform setup. Local SEO results in Full-Service typically take 60&ndash;90 days to show in rankings.</p>
-  <div class="addons rv">
-    <h3>Other add-ons, available once you're a client</h3>
-    <div class="addons__grid">
-      <div class="addon"><h4>After-hours FAQ bot</h4><p>The same AI text system answers common questions &mdash; pricing ranges, service area, hours &mdash; any time you're closed.</p></div>
-      <div class="addon"><h4>Website refresh retainer</h4><p>Monthly updates to your site: new photos, new reviews, seasonal promos, kept current without lifting a finger.</p></div>
-      <div class="addon"><h4>Google Business Profile optimization</h4><p>Photos, posts, Q&amp;A and categories tuned up so your profile shows up and converts.</p></div>
-      <div class="addon"><h4>Local SEO basics</h4><p>Directory and citation cleanup across the web so your business name, address and phone stay consistent everywhere.</p></div>
+  <div class="regular rv">
+    <h3>Regular plans, after the 5 Founding spots fill</h3>
+    <div class="regular__grid">
+      <div><b>Starter</b><span>$397/mo + $399 one-time setup</span><p>Missed-call text-back and lead capture.</p></div>
+      <div><b>Growth</b><span>$697/mo + $399 one-time setup</span><p>Adds review requests, quote follow-ups, appointment reminders and an owner dashboard.</p></div>
+      <div><b>Full-Service</b><span>From $1,200/mo</span><p>Priced by conversation. <a href="mailto:hello.coldfrontstudio@gmail.com?subject=ColdFront%20Full-Service%20inquiry">Email us</a></p></div>
     </div>
   </div>
 </section>
@@ -765,47 +809,50 @@ html.intro-on .badge,html.intro-on .hero h1 em,html.intro-on .hero__sub,html.int
 <section class="next" id="after" data-nav="light">
   <div class="next__head">
     <h2 class="h-lg rv" style="max-width:520px">What happens after you say yes</h2>
-    <p class="rv d1" style="color:#666;max-width:340px">Four steps. You stay in control of whether it continues.</p>
+    <p class="rv d1" style="color:#666;max-width:340px">Four steps. You decide at day 60 whether it continues.</p>
   </div>
   <ol class="tl" id="tl" style="list-style:none">
-    <li class="tl__step"><i>1</i><small>Day 1</small><h3>Quick intake form</h3><p>A short form instead of a call &mdash; your hours, service area and the jobs you want, on your own time.</p></li>
-    <li class="tl__step"><i>2</i><small>Same week</small><h3>Demo on your line</h3><p>After carrier registration is approved, we connect your number and send a short walkthrough video so you can test the text-back yourself.</p></li>
-    <li class="tl__step"><i>3</i><small>After your trial</small><h3>Review results together</h3><p>We go through the missed calls, conversations and any bookings that came in.</p></li>
-    <li class="tl__step"><i>4</i><small>Your call</small><h3>Decide if you continue</h3><p>Keep the monthly service or cancel it. The $399 setup fee is separate from the subscription trial; review the terms before checkout.</p></li>
+    <li class="tl__step"><i>1</i><small>Today</small><h3>Claim your spot</h3><p>Send us your shop name and cell below, or reply "yes" to our email. We send a 2-minute sign-up link: name, cell, shop name and a card. $0 charged.</p></li>
+    <li class="tl__step"><i>2</i><small>Right after sign-up</small><h3>Set up by text</h3><p>We text you to confirm your shop name and the number your calls forward from, then give you a local ColdFront number.</p></li>
+    <li class="tl__step"><i>3</i><small>Within 48 hours</small><h3>Turn on forwarding</h3><p>Forward unanswered and busy calls to your ColdFront number. We'll send steps for your phone company and help if you get stuck. Your 60 days start when it's live.</p></li>
+    <li class="tl__step"><i>4</i><small>Day 60</small><h3>Your call</h3><p>Keep it at $397/month, or cancel before day 60 and pay nothing.</p></li>
   </ol>
 </section>
 
 <!-- FAQ -->
 <section class="faq" id="faq" data-nav="light">
-  <h2 class="h-lg rv">Frequently asked questions</h2>
+  <h2 class="h-lg rv">Questions owners ask</h2>
   <div class="acc">
-    <div class="acc__item"><button class="acc__q" aria-expanded="true">What happens when someone calls and I don't answer?<svg width="20" height="20" viewBox="0 0 20 20" stroke="currentColor" stroke-width="1.5"><path d="M10 2v16M2 10h16"/></svg></button><div class="acc__a"><div><p>The caller gets a text from your business number. An AI assistant continues the conversation, asks what they need, collects the details and offers appointment times. You receive a summary.</p></div></div></div>
-    <div class="acc__item"><button class="acc__q" aria-expanded="false">Do I need to change my phone number?<svg width="20" height="20" viewBox="0 0 20 20" stroke="currentColor" stroke-width="1.5"><path d="M10 2v16M2 10h16"/></svg></button><div class="acc__a"><div><p>No. It works alongside your existing number through call forwarding for unanswered calls.</p></div></div></div>
-    <div class="acc__item"><button class="acc__q" aria-expanded="false">Is the website mockup really free?<svg width="20" height="20" viewBox="0 0 20 20" stroke="currentColor" stroke-width="1.5"><path d="M10 2v16M2 10h16"/></svg></button><div class="acc__a"><div><p>Yes. We build a sample with your business name, logo, location and photos so you can see it before talking to anyone. There's no obligation.</p></div></div></div>
-    <div class="acc__item"><button class="acc__q" aria-expanded="false">Which trades do you build for?<svg width="20" height="20" viewBox="0 0 20 20" stroke="currentColor" stroke-width="1.5"><path d="M10 2v16M2 10h16"/></svg></button><div class="acc__a"><div><p>Fence, pressure washing, garage doors, pool service, landscaping, appliance repair, electrical, HVAC, locksmith, plumbing, water damage restoration and roofing. Each has website design styles to choose from.</p></div></div></div>
-    <div class="acc__item"><button class="acc__q" aria-expanded="false">Can I stop at just the text-back, without the website?<svg width="20" height="20" viewBox="0 0 20 20" stroke="currentColor" stroke-width="1.5"><path d="M10 2v16M2 10h16"/></svg></button><div class="acc__a"><div><p>Missed-call recovery can work with your existing site. The published Starter package includes a website; contact us for a recovery-only quote.</p></div></div></div>
+    <div class="acc__item"><button class="acc__q" aria-expanded="true">Do I need a new phone number?<svg width="20" height="20" viewBox="0 0 20 20" stroke="currentColor" stroke-width="1.5"><path d="M10 2v16M2 10h16"/></svg></button><div class="acc__a"><div><p>No. You keep your number and answer calls as usual. Only calls you don't answer, or calls that hit a busy line, forward to your ColdFront number.</p></div></div></div>
+    <div class="acc__item"><button class="acc__q" aria-expanded="false">Why do you need a card if it's free?<svg width="20" height="20" viewBox="0 0 20 20" stroke="currentColor" stroke-width="1.5"><path d="M10 2v16M2 10h16"/></svg></button><div class="acc__a"><div><p>The card holds one of the 5 spots. Nothing is charged today, and nothing is charged until 60 days after your number goes live. To cancel before then, email hello.coldfrontstudio@gmail.com or reply to any of our texts, and you pay nothing.</p></div></div></div>
+    <div class="acc__item"><button class="acc__q" aria-expanded="false">What does the caller hear?<svg width="20" height="20" viewBox="0 0 20 20" stroke="currentColor" stroke-width="1.5"><path d="M10 2v16M2 10h16"/></svg></button><div class="acc__a"><div><p>A short message from your shop asking them to press 1 to get a text. Only callers who press 1 are texted, and anyone can reply STOP to opt out.</p></div></div></div>
+    <div class="acc__item"><button class="acc__q" aria-expanded="false">Does it book the appointment?<svg width="20" height="20" viewBox="0 0 20 20" stroke="currentColor" stroke-width="1.5"><path d="M10 2v16M2 10h16"/></svg></button><div class="acc__a"><div><p>No. It gets the problem, the caller's name and address and sends them to you, so you or your dispatcher call back and book it. Once a job is booked, you can send the customer a confirmation and reminder with a quick text command.</p></div></div></div>
+    <div class="acc__item"><button class="acc__q" aria-expanded="false">My shop line is a landline. Does it still work?<svg width="20" height="20" viewBox="0 0 20 20" stroke="currentColor" stroke-width="1.5"><path d="M10 2v16M2 10h16"/></svg></button><div class="acc__a"><div><p>Yes. Your shop line can be a landline or VoIP, as long as it can forward unanswered calls. The caller needs a mobile phone to get the text, which is why you should try the demo from your cell.</p></div></div></div>
+    <div class="acc__item"><button class="acc__q" aria-expanded="false">What's the catch with 60 days free?<svg width="20" height="20" viewBox="0 0 20 20" stroke="currentColor" stroke-width="1.5"><path d="M10 2v16M2 10h16"/></svg></button><div class="acc__a"><div><p>We're new and need proof from real shops. In return we ask for honest feedback and permission to share your results. If you give a testimonial, we'll note that you got the service free. We may ask for an honest Google review, but it's never required.</p></div></div></div>
+    <div class="acc__item"><button class="acc__q" aria-expanded="false">Is the sample website part of the offer?<svg width="20" height="20" viewBox="0 0 20 20" stroke="currentColor" stroke-width="1.5"><path d="M10 2v16M2 10h16"/></svg></button><div class="acc__a"><div><p>The sample is free to look at, with no obligation. The Founding Shop program covers the missed-call text-back. If you want the website built out too, just ask.</p></div></div></div>
   </div>
 </section>
 
 <!-- FINAL CTA -->
-<section class="final" id="mockup" data-nav="dark">
+<section class="final" id="claim" data-nav="dark">
   <div class="final__inner">
     <div>
-      <h2 class="h-xl rv">Your next job is calling right now</h2>
-      <p class="lead rv d1">Tell us about your business and we will build a free website mockup around it.</p>
-      <a class="call rv d2" href="mailto:hello.coldfrontstudio@gmail.com" style="font-size:clamp(18px,2.3vw,30px);overflow-wrap:anywhere">hello.coldfrontstudio@gmail.com</a>
+      <h2 class="h-xl rv">Want one of the 5 spots?</h2>
+      <p class="lead rv d1">Send your shop name and cell. We'll reach out there with your sign-up link and answer any questions first. Got our email? You can also just reply "yes".</p>
+      <a class="call rv d2" href="tel:+17068082127">Not sure yet? Call the demo: (706) 808-2127</a>
     </div>
     <form class="form rv d1" id="mockupForm" novalidate>
-      <label>Business name<input name="business" type="text" autocomplete="organization" aria-describedby="businessError" required></label>
+      <label>Shop name<input name="business" type="text" autocomplete="organization" aria-describedby="businessError" required></label>
       <span id="businessError" class="field-error" role="alert"></span>
       <label>Your trade<select name="trade"><option>Fence installation / repair</option><option>Pressure washing / exterior cleaning</option><option>Garage door</option><option>Pool service</option><option>Landscaping / hardscaping</option><option>Appliance repair</option><option>Electrical</option><option>HVAC</option><option>Locksmith</option><option>Plumbing</option><option>Water damage restoration</option><option>Roofing</option></select></label>
-      <label>Mobile number<input name="phone" type="tel" autocomplete="tel" inputmode="tel" maxlength="30" aria-describedby="phoneHelp phoneError" required></label>
+      <label>Your cell<input name="phone" type="tel" autocomplete="tel" inputmode="tel" maxlength="30" aria-describedby="phoneHelp phoneError" required></label>
       <span id="phoneError" class="field-error" role="alert"></span>
       <span id="phoneHelp" class="field-help">Include your area code, or country code for an international number.</span>
       <input type="hidden" name="style" value="">
       <input type="text" name="company_site" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
       <p class="style-choice" id="styleChoice" role="status"></p>
-      <button class="btn btn--white" type="submit">Open email request</button>
+      <button class="btn btn--white" type="submit">Claim a spot</button>
+      <p class="field-help">By sending, you agree ColdFront Studio may call or text you at this number about the Founding Shop program. Msg &amp; data rates may apply. Reply STOP to opt out.</p>
       <p id="formHelp" style="font-size:13px;color:#aab0d0">Opens your email app with your request filled in. Send the email to complete your request, or email <a href="mailto:hello.coldfrontstudio@gmail.com">hello.coldfrontstudio@gmail.com</a>.</p>
       <div class="form__msg" id="formMsg" role="status"></div>
       <div class="form__fallback" id="requestFallback" hidden><label for="requestText">Your request, ready to copy</label><textarea id="requestText" readonly></textarea><p class="field-help">If your email app does not open, copy this request and send it to hello.coldfrontstudio@gmail.com.</p></div>
@@ -817,15 +864,15 @@ html.intro-on .badge,html.intro-on .hero h1 em,html.intro-on .hero__sub,html.int
 <footer class="foot" data-nav="dark">
   <div class="foot__mark" aria-hidden="true">ColdFront</div>
   <div class="foot__grid">
-    <div><a href="#top" class="logo" style="margin-bottom:16px">ColdFront Studio</a><p style="color:#888;font-size:14px;max-width:260px;line-height:1.55">AI missed-call recovery and websites for home service businesses.</p></div>
-    <div><h4>Product</h4><ul><li><a href="/#how">How it works</a></li><li><a href="/#demo">How it texts back</a></li><li><a href="#pricing">Pricing</a></li></ul></div>
-    <div><h4>Trades</h4><ul><li><a href="/#trade">HVAC</a></li><li><a href="/#trade">Plumbing</a></li><li><a href="/#trade">Electrical</a></li><li><a href="/#trade">Roofing</a></li><li><a href="/#trade">All trades</a></li></ul></div>
-    <div><h4>Contact</h4><ul><li><a href="tel:+17068082127">(706) 808-2127</a></li><li><a href="mailto:hello.coldfrontstudio@gmail.com">Email us</a></li><li><a href="#mockup">Free mockup</a></li><li><a href="#faq">FAQ</a></li></ul></div>
+    <div><a href="#top" class="logo" style="margin-bottom:16px">ColdFront Studio</a><p style="color:#888;font-size:14px;max-width:260px;line-height:1.55">Missed-call text-back for home service shops.</p></div>
+    <div><h4>Product</h4><ul><li><a href="/#how">How it works</a></li><li><a href="/#demo">How it texts back</a></li><li><a href="#pricing">Founding offer</a></li></ul></div>
+    <div><h4>Get started</h4><ul><li><a href="#claim">Claim a spot</a></li><li><a href="#faq">FAQ</a></li></ul></div>
+    <div><h4>Contact</h4><ul><li><a href="tel:+17068082127">(706) 808-2127</a></li><li><a href="mailto:hello.coldfrontstudio@gmail.com">Email us</a></li><li><a href="#faq">FAQ</a></li></ul></div>
   </div>
   <div class="foot__base"><span>© 2026 ColdFront Studio</span><span><a href="https://onboarding.coldfront.studio/onboarding/" style="color:#888">Customer onboarding</a> &nbsp;&middot;&nbsp; <a href="/terms.html" style="color:#888">Terms</a> &nbsp;&middot;&nbsp; <a href="/privacy.html" style="color:#888">Privacy</a> &nbsp;&middot;&nbsp; <a href="/unsubscribe/" style="color:#888">Unsubscribe</a></span></div>
 </footer>
 
-<div class="mbar" id="mbar"><a class="btn btn--ghost" href="tel:+17068082127">Call now</a><a class="btn btn--white" id="mbarCta" href="#mockup">Free mockup</a></div>
+<div class="mbar" id="mbar"><a class="btn btn--white" href="tel:+17068082127">Call the demo</a><a class="btn btn--ghost" id="mbarCta" href="#claim">Claim a spot</a></div>
 
 <script>
 (function(){
@@ -872,15 +919,13 @@ html.intro-on .badge,html.intro-on .hero h1 em,html.intro-on .hero__sub,html.int
   var place=[city,state].filter(Boolean).join(', ');
   if(biz){
     $('#heroBadge').textContent='AI picks up when you can\'t \u00b7 '+biz+(place?' \u00b7 '+place:'');
-    $('#heroSub').textContent='When a call to '+biz+' goes unanswered, the caller gets a text back in seconds, so the job doesn\'t go to the next company. We also built you a free website. It is further down.';
-    document.title=biz+' — Stop Losing Jobs to Missed Calls | ColdFront Studio';
-    $('#annText').innerHTML='<b>Built for '+biz+'.</b> AI answers every missed call; a free website is included too.';
+    $('#heroSub').textContent='When a call to '+biz+' goes unanswered, the caller presses 1 and gets a text from '+biz+'. It asks what\'s wrong, their name and their address, then sends you the lead so you call back ready.';
+    document.title=biz+' — Missed-call text-back | ColdFront Studio';
+    var an=$('#annText');an.textContent='';var ab=document.createElement('b');ab.textContent='Built for '+biz+'.';an.appendChild(ab);an.appendChild(document.createTextNode(' Founding Shop program: 60 days free from go-live, $0 today, then $397/mo.'));
   }
   if(demoUrl){
-    var btn=$('#demoBtn');btn.href='#demo';btn.textContent='See how it works';
-    var second=$('#heroSecond');second.href='#yourdemo';second.textContent='See your free website';
-    $('#heroNote').textContent='The sample website is free. No credit card, no sign-up.';
-    var mb=$('#mbarCta');mb.href=designsHref(ownN);mb.target='_blank';mb.rel='noopener';mb.textContent='See your designs';
+    var second=$('#heroSecond');second.href='#yourdemo';second.textContent='See the sample website we built';
+    var mb=$('#mbarCta');mb.href=designsHref(ownN);mb.target='_blank';mb.rel='noopener';mb.textContent='See your website';
     /* strip of the three designs: the lead's own first, then the other two (all personalized) */
     var ALT={'hvac-clone':['hvac','hvac.html'],'plumbing-clone':['plumbing','plumbing.html'],'electric-clone':['electrical','electrician.html'],'locksmith-clone':['locksmith','locksmith.html'],'restoration-clone':['restoration','water-damage-restoration.html'],'roofing-clone':['roofing','roofing.html'],'appliance-clone':['appliance','appliance-repair.html']};
     var isLegacy=LEGACY.hasOwnProperty(trade);
@@ -896,25 +941,29 @@ html.intro-on .badge,html.intro-on .hero h1 em,html.intro-on .hero__sub,html.int
     var order=SHOW.slice();
     var yd=$('#yourdemo'),stage=$('#ydStage');
     yd.hidden=false;
-    $('#ydH').textContent=biz?'And the free website we built for '+biz+'.':'And a free sample website, like the one we would build for you.';
+    $('#ydH').textContent=biz?'Bonus: a sample website we built for '+biz+'.':'Bonus: a sample website, like the one we would build for you.';
     $('#ydBtn').href=designsHref(1);
+    /* phones and slow or data-saver connections get no live previews: each card is a tap-to-open poster instead (saves ~12 MB) */
+    var cn=navigator.connection||{};
+    var lite=matchMedia('(max-width:820px)').matches||cn.saveData===true||/(^|-)2g|3g/.test(cn.effectiveType||'');
     function calm(fr){try{var d=fr.contentDocument;if(!d)return;d.querySelectorAll('video').forEach(function(v){v.pause();v.removeAttribute('autoplay');v.autoplay=false;v.preload='none'})}catch(e){}}
 
     /* one row, each design shown once. The three cards wrap around by position (nothing is duplicated or re-inserted), so the loop has no seam */
     var cards=order.map(function(n,idx){
       var u=variantUrl(n),c=document.createElement('article');
       c.className='yd__card'+(idx===0?' own':'');
-      c.innerHTML='<div class="yd__frame"><div class="bf"><div class="bf__bar"><i></i><i></i><i></i><span class="bf__url"></span></div><div class="bf__view"><div class="bf__poster"><div><b></b>Loading this design\u2026</div></div></div></div></div>'+
+      c.innerHTML='<div class="yd__frame"><div class="bf"><div class="bf__bar"><i></i><i></i><i></i><span class="bf__url"></span></div><div class="bf__view"><div class="bf__poster"><div><b></b><span class="bf__msg">Loading this design\u2026</span></div></div></div></div></div>'+
         '<div class="yd__meta"><div><span class="yd__tag"></span><b class="yd__name"></b></div><a class="link-arrow" target="_blank" rel="noopener">View full size <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 8h12M9 3l5 5-5 5"/></svg></a></div>';
       $('.bf__url',c).textContent=location.host+u.split('?')[0];
       $('.bf__poster b',c).textContent=biz||'Your website';
+      if(lite){$('.bf__msg',c).textContent='Tap to open design '+(idx+1)+' \u2192';c.classList.add('lite')}
       $('.yd__tag',c).textContent=idx===0?'Featured':'Also available';
       $('.yd__name',c).textContent='Style '+(idx+1);
       $('.yd__meta a',c).href=designsHref(idx+1);
       var view=$('.bf__view',c),fr=document.createElement('iframe');
       fr.dataset.src=u;fr.tabIndex=-1;fr.title='Preview of design '+(idx+1);
       fr.addEventListener('load',function(){var po=$('.bf__poster',view);if(po)po.remove();calm(fr);setTimeout(function(){calm(fr)},900)});
-      view.appendChild(fr);
+      if(!lite)view.appendChild(fr);
       var link=document.createElement('a');link.href=designsHref(idx+1);link.target='_blank';link.rel='noopener';link.textContent='Open design '+(idx+1);view.appendChild(link);
       stage.appendChild(c);
       return {c:c,view:view,fr:fr};
@@ -946,7 +995,8 @@ html.intro-on .badge,html.intro-on .hero h1 em,html.intro-on .hero__sub,html.int
     layout();requestAnimationFrame(layout);addEventListener('resize',layout);addEventListener('load',layout);
     document.addEventListener('visibilitychange',kick);
     /* previews load one at a time, only once the row is near the screen; hidden again when it is far away */
-    function loadFrames(){if(loaded)return;loaded=true;cards.forEach(function(k,i){setTimeout(function(){k.fr.src=k.fr.dataset.src},i*600)})}
+    if(lite)$('#ydNote').textContent='Tap any design to open the full site in a new tab.';
+    function loadFrames(){if(loaded||lite)return;loaded=true;cards.forEach(function(k,i){setTimeout(function(){k.fr.src=k.fr.dataset.src},i*600)})}
     new IntersectionObserver(function(es){
       inView=es[0].isIntersecting;
       cards.forEach(function(k){k.fr.style.visibility=inView?'visible':'hidden'});
@@ -994,14 +1044,15 @@ html.intro-on .badge,html.intro-on .hero h1 em,html.intro-on .hero__sub,html.int
   function play(){
     clearT();chat.innerHTML='';var c=CHAT[nkey]||CHAT._;
     var seq=[
-      ['sys','Missed call \u00b7 5:42 PM'],
+      ['sys','Missed call \u00b7 5:42 PM \u00b7 caller pressed 1'],
       ['msg msg--in','Hi, this is '+bizName+'. Sorry we missed your call! What can we help you with?'],
       ['msg msg--out',c.ask],
       ['msg msg--in',c.q2],
       ['msg msg--out',c.a2],
-      ['msg msg--in',c.who?'Got it. We can have '+c.who+' there '+c.slot+'. Does that work?':'Got it. We can do a free estimate '+c.slot+'. Does that work?'],
-      ['msg msg--out','Yes please'],
-      ['msg msg--in','Booked \u2713 '+c.slot+'. You\u2019ll get a reminder before we arrive.']
+      ['msg msg--in','Thanks. What\u2019s your name and the service address?'],
+      ['msg msg--out','Sam, 14 Oak St'],
+      ['msg msg--in','Thanks, Sam. I\u2019ve passed this to the team so they can call you back.'],
+      ['sys sys--ok','Lead sent to '+bizName+': Sam \u00b7 14 Oak St']
     ];
     if(reduce){seq.forEach(function(m){add(m[0],m[1],false)});return}
     var t=0;
@@ -1032,7 +1083,7 @@ html.intro-on .badge,html.intro-on .hero h1 em,html.intro-on .hero__sub,html.int
     $('#mCallsO').textContent=calls;$('#mCloseO').textContent=pct+'%';$('#mJobO').textContent=money(job);
     var lost=calls*pct/100*job,jobs=calls*pct/100,need=Math.max(1,Math.ceil(PLAN/job));
     $('#mathLost').textContent=money(lost);
-    $('#mathBreak').innerHTML=lost<PLAN?'At these numbers, missed calls cost you less than the '+money(PLAN)+' Starter plan, so it would not pay for itself yet. Move the sliders to your real numbers to see how it looks for you.':'That is about <b>'+(Math.round(jobs*10)/10)+' job'+(Math.round(jobs*10)/10===1?'':'s')+'</b> a month. The Starter plan is '+money(PLAN)+' a month, so winning back <b>'+need+' job'+(need===1?'':'s')+'</b> a month would cover it.';
+    $('#mathBreak').innerHTML=lost<PLAN?'At these numbers, missed calls cost you less than the '+money(PLAN)+'/month price after the free 60 days, so it would not pay for itself yet. Move the sliders to your real numbers to see how it looks for you.':'That is about <b>'+(Math.round(jobs*10)/10)+' job'+(Math.round(jobs*10)/10===1?'':'s')+'</b> a month. After the free 60 days it is '+money(PLAN)+' a month, so winning back <b>'+need+' job'+(need===1?'':'s')+'</b> a month would cover it.';
   }
   [mC,mP,mJ].forEach(function(el){el.addEventListener('input',calc)});calc();
 
@@ -1072,7 +1123,7 @@ html.intro-on .badge,html.intro-on .hero h1 em,html.intro-on .hero__sub,html.int
   var OWNER_EMAIL='hello.coldfrontstudio@gmail.com';
   var mf=f;
   if(FORM_ENDPOINT){
-    var sb=mf.querySelector('button[type=submit]');if(sb)sb.textContent='Send my request';
+    var sb=mf.querySelector('button[type=submit]');if(sb)sb.textContent='Claim a spot';
     var fh=$('#formHelp');if(fh)fh.textContent='We get your request right away and reach out to the number you give us.';
   }
   mf.addEventListener('submit',function(e){
@@ -1085,13 +1136,13 @@ html.intro-on .badge,html.intro-on .hero h1 em,html.intro-on .hero__sub,html.int
     f.phone.setCustomValidity(phoneError);$('#phoneError').textContent=phoneError;f.phone.setAttribute('aria-invalid',!!phoneError);
     if(!f.reportValidity()){msg.textContent='Check your business name and phone number above.';return;}
     var st=f.elements.namedItem('style').value;
-    var text='Business: '+f.business.value.trim()+'\nTrade: '+f.trade.value+'\nMobile: '+f.phone.value.trim()+(st?'\nPreferred design: '+st:'')+'\n\nI would like a free website mockup for my business.';
+    var text='Business: '+f.business.value.trim()+'\nTrade: '+f.trade.value+'\nMobile: '+f.phone.value.trim()+(st?'\nPreferred design: '+st:'')+'\n\nI would like a Founding Shop spot.';
     function viaEmailApp(){
       $('#requestText').value=text;$('#requestFallback').hidden=false;
-      window.location.href='mailto:'+OWNER_EMAIL+'?subject='+encodeURIComponent('Free website mockup request')+'&body='+encodeURIComponent(text);
+      window.location.href='mailto:'+OWNER_EMAIL+'?subject='+encodeURIComponent('Founding Shop request')+'&body='+encodeURIComponent(text);
     }
     if(!FORM_ENDPOINT){viaEmailApp();msg.textContent='Your email app will open with the request. Send it there to complete your request. If it does not open, email '+OWNER_EMAIL+'.';return}
-    var payload={subject:'Free website mockup request: '+f.business.value.trim(),_subject:'Free website mockup request: '+f.business.value.trim(),from_name:f.business.value.trim(),
+    var payload={subject:'Founding Shop request: '+f.business.value.trim(),_subject:'Founding Shop request: '+f.business.value.trim(),from_name:f.business.value.trim(),
       business:f.business.value.trim(),trade:f.trade.value,phone:f.phone.value.trim(),preferred_design:st,message:text,page:location.href,botcheck:'',lead_business_param:biz,lead_trade_param:trade,lead_style_param:style};
     if(FORM_ACCESS_KEY)payload.access_key=FORM_ACCESS_KEY;
     var label=btn.textContent;btn.disabled=true;btn.textContent='Sending\u2026';msg.textContent='';
@@ -1166,7 +1217,7 @@ html.intro-on .badge,html.intro-on .hero h1 em,html.intro-on .hero__sub,html.int
     if(h.indexOf('/outreach/designs/')===0)track('click-see-designs');
     else if(h.indexOf('tel:')===0)track('click-call');
     else if(h.indexOf('buy.stripe.com')>-1)track('click-stripe');
-    else if(h==='#mockup')track('click-free-mockup');
+    else if(h==='#claim')track('click-claim-spot');
   },true);
 
   window.__cfReady=true;
