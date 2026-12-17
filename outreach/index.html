@@ -21,6 +21,12 @@
 <meta property="og:description" content="Missed callers press 1 and get a text from your shop, and you get their name, address and problem. Founding Shop program: 60 days free from go-live.">
 <meta property="og:url" content="https://coldfront.studio/outreach/">
 <meta property="og:type" content="website">
+<meta property="og:image" content="https://coldfront.studio/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="ColdFront Studio: missed HVAC calls, texted back in seconds. Call the demo at (706) 808-2127.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://coldfront.studio/og.png">
 <meta name="theme-color" content="#0A0A0F">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -452,6 +458,7 @@ body.menu-open .nav{background:var(--bg);color:#fff}
 .bf__view iframe{position:absolute;left:0;top:0;width:1280px;height:1000px;border:0;transform-origin:0 0;pointer-events:none;background:#fff}
 .bf__view a{position:absolute;inset:0;z-index:2;font-size:0}
 .bf__poster{position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:24px;background:linear-gradient(160deg,#17171f,#0f0f14);color:#8b8b99;font-size:13px}
+.yd__card.lite .bf__msg{display:inline-block;margin-top:6px;padding:8px 14px;border-radius:999px;background:#4B6EFF;color:#fff;font-weight:500}
 .bf__poster b{display:block;font-size:clamp(20px,2.4vw,30px);font-weight:300;letter-spacing:-.05em;color:#fff;margin-bottom:8px}
 .hero__tag{margin:16px auto 0;max-width:440px;font-size:14.5px;line-height:1.45;color:#c9c9d6}
 .hero__tag b{color:#fff;font-weight:500}
@@ -577,6 +584,9 @@ html.intro-on .badge,html.intro-on .hero h1 em,html.intro-on .hero__sub,html.int
 .offer__terms{display:grid;gap:12px;border-top:1px solid var(--line);padding-top:22px}
 .offer__terms p{font-size:15.5px;line-height:1.5;color:#333}
 .offer__terms b{color:#000;font-weight:600}
+.spots{display:inline-flex;align-items:center;gap:8px;margin:14px 0 0;font-size:14px;color:#333;background:#f1f3ff;border-radius:999px;padding:6px 12px}
+.spots i{width:8px;height:8px;border-radius:50%;background:#1fa463;box-shadow:0 0 0 3px rgba(31,164,99,.18)}
+.spots b{color:#000;font-weight:600}
 .offer__card{background:#f1f3ff;border-radius:6px;padding:12px 14px}
 .offer__cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px}
 .offer__cta .btn{flex:1 1 180px}
@@ -663,7 +673,7 @@ html.intro-on .badge,html.intro-on .hero h1 em,html.intro-on .hero__sub,html.int
   </div>
   <div class="showcase showcase--vid">
     <div class="vid rv" id="vid">
-      <video id="walk" src="/outreach/how-it-works.mp4#t=0.1" preload="metadata" playsinline aria-label="Walkthrough video: how a missed call becomes a text and a lead"></video>
+      <video id="walk" src="/outreach/how-it-works.mp4" poster="/outreach/how-it-works.jpg" preload="none" playsinline aria-label="Walkthrough video: how a missed call becomes a text and a lead"></video>
       <button class="vid__play" id="vidPlay" type="button" aria-label="Play the walkthrough video"><span><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 4l14 8-14 8z"/></svg></span></button>
     </div>
     <p class="vid__cap">A walkthrough using an HVAC business as the example. It works the same way for every trade. About 2 minutes, tap play.</p>
@@ -710,7 +720,7 @@ html.intro-on .badge,html.intro-on .hero h1 em,html.intro-on .hero__sub,html.int
     <a class="btn btn--black rv d1" id="ydBtn" href="#" target="_blank" rel="noopener">See all 3 designs</a>
   </div>
   <div class="yd__stage" id="ydStage" role="group" aria-label="Three website designs for your business"></div>
-  <p class="yd__note">Live previews. Click any design to open the full site in a new tab.</p>
+  <p class="yd__note" id="ydNote">Live previews. Click any design to open the full site in a new tab.</p>
 </section>
 
 <!-- THE MATH -->
@@ -755,6 +765,8 @@ html.intro-on .badge,html.intro-on .hero h1 em,html.intro-on .hero__sub,html.int
   <div class="offer rv">
     <div class="offer__main">
       <span class="plan__tag">Founding Shop</span>
+      <!-- FOUNDING SPOTS: update by hand when a shop signs (change both numbers in data-left and the text) -->
+      <p class="spots" data-left="5"><i></i><b>5 of 5</b> founding spots open</p>
       <div class="price">$0<small> today</small></div>
       <div class="offer__terms">
         <p><b>60 days free from go-live.</b> Go-live is the day your ColdFront number is set up, not the day you sign up.</p>
@@ -931,23 +943,27 @@ html.intro-on .badge,html.intro-on .hero h1 em,html.intro-on .hero__sub,html.int
     yd.hidden=false;
     $('#ydH').textContent=biz?'Bonus: a sample website we built for '+biz+'.':'Bonus: a sample website, like the one we would build for you.';
     $('#ydBtn').href=designsHref(1);
+    /* phones and slow or data-saver connections get no live previews: each card is a tap-to-open poster instead (saves ~12 MB) */
+    var cn=navigator.connection||{};
+    var lite=matchMedia('(max-width:820px)').matches||cn.saveData===true||/(^|-)2g|3g/.test(cn.effectiveType||'');
     function calm(fr){try{var d=fr.contentDocument;if(!d)return;d.querySelectorAll('video').forEach(function(v){v.pause();v.removeAttribute('autoplay');v.autoplay=false;v.preload='none'})}catch(e){}}
 
     /* one row, each design shown once. The three cards wrap around by position (nothing is duplicated or re-inserted), so the loop has no seam */
     var cards=order.map(function(n,idx){
       var u=variantUrl(n),c=document.createElement('article');
       c.className='yd__card'+(idx===0?' own':'');
-      c.innerHTML='<div class="yd__frame"><div class="bf"><div class="bf__bar"><i></i><i></i><i></i><span class="bf__url"></span></div><div class="bf__view"><div class="bf__poster"><div><b></b>Loading this design\u2026</div></div></div></div></div>'+
+      c.innerHTML='<div class="yd__frame"><div class="bf"><div class="bf__bar"><i></i><i></i><i></i><span class="bf__url"></span></div><div class="bf__view"><div class="bf__poster"><div><b></b><span class="bf__msg">Loading this design\u2026</span></div></div></div></div></div>'+
         '<div class="yd__meta"><div><span class="yd__tag"></span><b class="yd__name"></b></div><a class="link-arrow" target="_blank" rel="noopener">View full size <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 8h12M9 3l5 5-5 5"/></svg></a></div>';
       $('.bf__url',c).textContent=location.host+u.split('?')[0];
       $('.bf__poster b',c).textContent=biz||'Your website';
+      if(lite){$('.bf__msg',c).textContent='Tap to open design '+(idx+1)+' \u2192';c.classList.add('lite')}
       $('.yd__tag',c).textContent=idx===0?'Featured':'Also available';
       $('.yd__name',c).textContent='Style '+(idx+1);
       $('.yd__meta a',c).href=designsHref(idx+1);
       var view=$('.bf__view',c),fr=document.createElement('iframe');
       fr.dataset.src=u;fr.tabIndex=-1;fr.title='Preview of design '+(idx+1);
       fr.addEventListener('load',function(){var po=$('.bf__poster',view);if(po)po.remove();calm(fr);setTimeout(function(){calm(fr)},900)});
-      view.appendChild(fr);
+      if(!lite)view.appendChild(fr);
       var link=document.createElement('a');link.href=designsHref(idx+1);link.target='_blank';link.rel='noopener';link.textContent='Open design '+(idx+1);view.appendChild(link);
       stage.appendChild(c);
       return {c:c,view:view,fr:fr};
@@ -979,7 +995,8 @@ html.intro-on .badge,html.intro-on .hero h1 em,html.intro-on .hero__sub,html.int
     layout();requestAnimationFrame(layout);addEventListener('resize',layout);addEventListener('load',layout);
     document.addEventListener('visibilitychange',kick);
     /* previews load one at a time, only once the row is near the screen; hidden again when it is far away */
-    function loadFrames(){if(loaded)return;loaded=true;cards.forEach(function(k,i){setTimeout(function(){k.fr.src=k.fr.dataset.src},i*600)})}
+    if(lite)$('#ydNote').textContent='Tap any design to open the full site in a new tab.';
+    function loadFrames(){if(loaded||lite)return;loaded=true;cards.forEach(function(k,i){setTimeout(function(){k.fr.src=k.fr.dataset.src},i*600)})}
     new IntersectionObserver(function(es){
       inView=es[0].isIntersecting;
       cards.forEach(function(k){k.fr.style.visibility=inView?'visible':'hidden'});
